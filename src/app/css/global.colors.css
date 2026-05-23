@@ -1,0 +1,39 @@
+:root {
+  /* color palette */
+  --primary: #495e57;
+  --primary-hover: #385048;
+  --primary-emphasis: #f4ce14;
+  --primary-emphasis-hover: #c3a510;
+  --secondary: #ee9972;
+  --secondary-emphasis: #fbdabb;
+  --highlight: #edefee;
+  --highlight-emphasis: #333333;
+}
+
+.text-white {
+  color: white;
+}
+
+.text-black {
+  color: black;
+}
+
+@media (prefers-color-scheme: dark) {
+  .body {
+    background-color: var(--highlight-emphasis);
+    color: var(--highlight);
+  }
+
+  .text-white {
+    color: var(--highlight-emphasis);
+  }
+
+  .text-black {
+    color: var(--highlight);
+  }
+}
+
+.body {
+  background-color: var(--highlight);
+  color: var(--highlight-emphasis);
+}

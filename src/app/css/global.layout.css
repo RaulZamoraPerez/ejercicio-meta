@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.pusher {
+  min-height: calc(100vh - 240px);
+}

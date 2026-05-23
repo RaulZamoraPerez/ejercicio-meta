@@ -1,0 +1,26 @@
+.font-karla {
+    font-family: var(--font-karla), sans-serif;
+}
+
+.font-markazi {
+    font-family: var(--font-markazi), serif;
+}
+
+/* font styles for body text and headings */
+
+body {
+    font-family: var(--font-karla), var(--font-markazi), sans-serif;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: var(--font-markazi), serif;
+}
+
+.p {
+    font-family: var(--font-karla), sans-serif;
+}

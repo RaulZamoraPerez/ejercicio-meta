@@ -1,0 +1,31 @@
+.special-section {
+    margin-top: 100px;
+}
+
+.special-section .section-title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.special-section .section-title h1 {
+    margin: 0px;
+    /* font */
+    font-family: var(--font-markazi), serif;
+    font-size: 38pt;
+    font-weight: bold;
+    line-height: 1.0;
+}
+
+.special-section .section-title .btn {
+    height: auto;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    .special-section .section-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

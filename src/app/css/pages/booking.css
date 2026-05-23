@@ -1,0 +1,60 @@
+/* BookingForm.css */
+
+.booking-container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.booking-container h1 {
+    margin: 0;
+    margin-bottom: 10px;
+    text-align: center;
+    /* font */
+    font-size: 30pt;
+    line-height: 0.8;
+    /* color */
+    color: var(--highlight-emphasis);
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 800px;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: var(--highlight-emphasis);
+}
+
+input,
+select {
+    width: calc(100% - 1.2rem);
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--highlight-emphasis);
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+.form-wrapper button[type="submit"] {
+    width: 80%;
+    position: relative;
+    margin: 0 10% 0 10%;
+}
